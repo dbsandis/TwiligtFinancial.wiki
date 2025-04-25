@@ -2,16 +2,16 @@ Great — thanks for clarifying your timeline. Since you’ll be **part-time unt
 
 ---
 
-## 🗓️ Revised 12-Month Plan for *Haven Financial Services*  
+## 🗓️ Revised 12-Month Plan for *Twilight Financial Services*  
 *With full-time transition on March 15, 2026*
 
 ---
 
 ### ✅ **Now – June 2025 (Foundational Prep — Part-Time Friendly)**  
-**Goal:** Set your base while keeping workload light
+**Goal:** Set your base while keeping the workload light
 
 1. **Business Registration**  
-   - Finalize LLC, EIN, and name ("Haven Financial Services" confirmed ✅)  
+   - Finalize LLC, EIN, and name ("Twilight Financial Services" confirmed ✅)  
    - Draft a basic operating agreement
 
 2. **Certifications & Learning (Evenings/Weekends)**  
@@ -32,12 +32,12 @@ Great — thanks for clarifying your timeline. Since you’ll be **part-time unt
 **Goal:** Start building systems and brand presence
 
 1. **Website + Branding (Weekend Project)**  
-   - Launch a 1-page site with landing form and logo  
+   - Launch a 1-page site with a landing form and logo  
    - Set up Google My Business, email, and social handles
 
 2. **Technology & Tools**  
    - Choose tax software (Drake, TaxSlayer Pro, etc.)  
-   - Setup QuickBooks and Airtable/Notion for client tracking  
+   - Set up QuickBooks and Airtable/Notion for client tracking  
    - Build reusable client templates (budget sheets, intake forms)
 
 3. **Design Mobile-Friendly Client Experience**  
@@ -65,7 +65,7 @@ Great — thanks for clarifying your timeline. Since you’ll be **part-time unt
 ### 🚀 **March 15, 2026 – Onward (Full-Time Business Mode)**  
 **Goal:** Go all-in with confidence and a tested foundation
 
-1. **Hard Launch: Haven Financial Services**  
+1. **Hard Launch: Twilight Financial Services**  
    - Email + social campaign to announce full-time availability  
    - Introduce additional services (group coaching, therapy space packages, etc.)
 
